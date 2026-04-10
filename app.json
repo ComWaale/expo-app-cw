@@ -1,15 +1,14 @@
 {
   "expo": {
-    "name": "LMS",
-    "slug": "LMS",
+    "name": "lms",
+    "slug": "lms",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "lms",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.vadinsavin.LMS"
+      "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +18,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.vadinsavin.LMS"
+      "package": "com.commercewaale.cw"
     },
     "web": {
       "output": "static",
@@ -39,11 +38,19 @@
       ],
       "@clerk/expo",
       "expo-secure-store",
-      "expo-web-browser"
+      "expo-web-browser",
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f983ec54-77d0-4014-bb27-b4b734df8015"
+      }
+    },
+    "owner": "aman0p"
   }
 }
